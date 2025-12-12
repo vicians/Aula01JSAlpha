@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    height: 100vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    font-family: Arial, sans-serif;
+    background-color: #f9fdfe; 
+    color: rgb(0, 0, 0);
+}
+
+
+.lanche{
+
+    border: 1px solid;
+    border-color: rgb(6, 6, 6);
+    padding: 10px;
+    margin: 5px;
+    float:left;
+    cursor: pointer;
+}
+
+.selecionado{
+
+    background-color: rgb(23, 134, 116);
+    color:white
+
+}

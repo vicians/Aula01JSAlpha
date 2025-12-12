@@ -1,0 +1,11 @@
+#botaoContador {
+    padding: 20px 40px;     /* Botão gordinho */
+    font-size: 24px;        /* Letra grande */
+    cursor: pointer;        /* Mãozinha */
+    background-color: #247e6a; /* Amarelo */
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #ffffff;
+}
+

@@ -1,0 +1,29 @@
+#btnverde {
+    background-color: rgb(23, 134, 116);
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#fade {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex; justify-content: center; align-items: center;
+}
+
+#fade.escondido{
+    display: none;
+}
+
+#modal { background-color: white; padding: 20px; border-radius: 10px; width: 300px; 
+}
+
+.cabecalho { text-align: right; 
+}
+#btn-fechar { border: none; background: none; font-size: 20px; cursor: pointer; 
+}
+
+
